@@ -1,0 +1,79 @@
+@use '../../styles/tokens' as *;
+
+.cart-drawer {
+  --bs-offcanvas-width: min(480px, 100vw);
+
+  .offcanvas-title { font-size: 1.9rem; }
+}
+
+.checkout-step {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  &__body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem 1.25rem;
+  }
+
+  &__footer {
+    border-top: 1px solid $border-soft;
+    padding: 1rem 1.25rem;
+    background: #fff;
+  }
+
+  .form-control, .form-select { min-height: 44px; font-size: 1rem; }
+  .form-label { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.25rem; }
+  legend { font-family: $font-body; font-weight: 800; }
+}
+
+.option-card {
+  border: 1px solid $border-soft;
+  border-radius: 0.75rem;
+  padding: 0.75rem 0.75rem 0.75rem 2.25rem;
+  margin-bottom: 0.5rem;
+
+  &:has(.form-check-input:checked) {
+    border-color: $rose;
+    background: $blush;
+  }
+}
+
+.cart-line {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+
+  &__art {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.5rem;
+    background: $blush;
+    object-fit: cover;
+  }
+
+  &__qty {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    .btn { width: 36px; height: 36px; border-radius: 50%; padding: 0; }
+  }
+}
+
+.order-totals {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 0.15rem;
+  margin-bottom: 0.75rem;
+
+  dt { font-weight: 400; }
+  dd { margin: 0; text-align: right; }
+
+  &__total {
+    font-size: 1.2rem;
+    font-weight: 800;
+  }
+}

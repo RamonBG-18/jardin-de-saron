@@ -1,0 +1,22 @@
+@use '../../styles/tokens' as *;
+
+.category-bar {
+  background: #fff;
+  border-bottom: 1px solid $border-soft;
+
+  &__list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0.25rem;
+    padding-block: 0.5rem;
+    scrollbar-width: none;
+
+    .nav-link {
+      white-space: nowrap;
+      border-radius: 999px;
+      color: $ink;
+      font-weight: 700;
+      padding: 0.5rem 1rem;
+    }
+  }
+}

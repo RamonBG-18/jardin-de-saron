@@ -1,0 +1,37 @@
+@use '../../styles/tokens' as *;
+
+.site-footer {
+  background: $ink;
+  color: #f3dbe3;
+  padding-block: 3rem 2rem;
+
+  &__title {
+    font-size: 1.4rem;
+    color: #fff;
+  }
+
+  a, &__link {
+    color: #f9c2d3;
+    text-decoration: none;
+    &:hover { color: #fff; }
+  }
+
+  &__payments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  &__pay {
+    background: #fff;
+    color: $ink;
+    border-radius: 0.375rem;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+}

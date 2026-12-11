@@ -1,0 +1,50 @@
+@use '../../styles/tokens' as *;
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: #fff;
+  border-bottom: 1px solid $border-soft;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-block: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  &__logo {
+    font-family: $font-display;
+    font-weight: 700;
+    font-size: 1.75rem;
+    color: $rose;
+    text-decoration: none;
+    margin-right: auto;
+  }
+
+  &__search {
+    flex: 1 1 280px;
+    max-width: 520px;
+
+    .form-control {
+      border-radius: 999px;
+      background: $blush;
+      border-color: transparent;
+      min-height: 44px;
+    }
+  }
+
+  &__cart {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    min-height: 44px;
+  }
+
+  @media (max-width: 575.98px) {
+    &__search { order: 3; flex-basis: 100%; max-width: none; }
+  }
+}

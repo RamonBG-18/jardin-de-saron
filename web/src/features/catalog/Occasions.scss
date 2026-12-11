@@ -1,0 +1,37 @@
+@use '../../styles/tokens' as *;
+
+.occasions {
+  padding-block: 2.5rem 0;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 56px;
+    padding: 0.75rem 1rem;
+    border: 1px solid $border-soft;
+    border-radius: 1rem;
+    background: #fff;
+    color: $ink;
+    font-weight: 700;
+    text-align: left;
+
+    &:hover { border-color: $rose-light; }
+    &[aria-pressed='true'] { border-color: $rose; background: $blush; }
+  }
+
+  &__dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--tint);
+    flex: none;
+  }
+}

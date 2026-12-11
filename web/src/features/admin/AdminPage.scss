@@ -1,0 +1,12 @@
+@use '../../styles/tokens' as *;
+
+.admin {
+  min-height: 100vh;
+  background: $blush;
+
+  .navbar-brand { font-family: $font-display; font-size: 1.5rem; }
+}
+
+.admin-login { max-width: 420px; }
+
+.admin-price-col { min-width: 140px; }

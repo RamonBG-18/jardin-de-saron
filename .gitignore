@@ -1,0 +1,13 @@
+.env
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+web/node_modules/
+web/dist/
+.env.*
+!.env.example
+venv/
+**/venv/
+node_modules/
+*.pem
+*.key

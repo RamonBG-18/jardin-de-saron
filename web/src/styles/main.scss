@@ -1,0 +1,60 @@
+@use 'tokens' as *;
+
+// 1. Personalización de Bootstrap (antes de importarlo)
+$primary: $rose;
+$success: $leaf;
+$body-color: $ink;
+$font-family-sans-serif: $font-body;
+$headings-font-family: $font-display;
+$headings-font-weight: 700;
+$border-radius: 0.75rem;
+$border-radius-sm: 0.5rem;
+$border-radius-lg: 1rem;
+$btn-font-weight: 700;
+$card-border-color: $border-soft;
+$link-color: $rose;
+$enable-shadows: false;
+$theme-colors-extra: ('accent': $gold, 'blush': $blush);
+
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+$theme-colors: map-merge($theme-colors, $theme-colors-extra);
+@import 'bootstrap/scss/variables-dark';
+@import 'bootstrap/scss/maps';
+@import 'bootstrap/scss/mixins';
+@import 'bootstrap/scss/utilities';
+@import 'bootstrap/scss/root';
+@import 'bootstrap/scss/reboot';
+@import 'bootstrap/scss/type';
+@import 'bootstrap/scss/images';
+@import 'bootstrap/scss/containers';
+@import 'bootstrap/scss/grid';
+@import 'bootstrap/scss/tables';
+@import 'bootstrap/scss/forms';
+@import 'bootstrap/scss/buttons';
+@import 'bootstrap/scss/transitions';
+@import 'bootstrap/scss/nav';
+@import 'bootstrap/scss/navbar';
+@import 'bootstrap/scss/card';
+@import 'bootstrap/scss/badge';
+@import 'bootstrap/scss/alert';
+@import 'bootstrap/scss/list-group';
+@import 'bootstrap/scss/close';
+@import 'bootstrap/scss/toasts';
+@import 'bootstrap/scss/modal';
+@import 'bootstrap/scss/offcanvas';
+@import 'bootstrap/scss/spinners';
+@import 'bootstrap/scss/helpers';
+@import 'bootstrap/scss/utilities/api';
+
+// 2. Estilos base del sitio
+html { scroll-padding-top: 8rem; }
+
+body { -webkit-font-smoothing: antialiased; }
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.05;
+}
+
+:focus-visible { outline: 3px solid $gold; outline-offset: 2px; }
